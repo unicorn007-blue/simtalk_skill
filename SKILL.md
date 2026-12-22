@@ -6,7 +6,7 @@ user-invocable: true
 disable-model-invocation: false
 ---
 
-# PlantSimulation Copilot
+# SimTalk Skill
 
 ## Goal
 Generate Plant Simulation code and modeling guidance that is traceable to the provided documentation
